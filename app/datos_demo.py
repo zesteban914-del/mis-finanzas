@@ -5,12 +5,12 @@ Es idempotente: no duplica cuentas, categorías ni demás registros, y no
 toca cuentas que no sean de demostración.
 
 Cuentas (son de DEMOSTRACIÓN; no usar estas contraseñas en producción):
-  Administrador       admin@misfinanzas.test     Admin12345
-  Personal (Gratis)   demo@misfinanzas.test      Demo12345
-  Negocio (Pro)       espiga@misfinanzas.test    Espiga12345
-    · Empleada        laura@misfinanzas.test     Empleado12345
-    · Contador        contador@misfinanzas.test  Contador12345
-  Desactivada         inactiva@misfinanzas.test  Inactiva12345
+  Administrador       admin@gmail.com     Admin12345
+  Personal (Gratis)   juan@gmail.com      Demo12345
+  Negocio (Pro)       espiga@gmail.com    Espiga12345
+    · Empleada        laura@gmail.com     Empleado12345
+    · Contador        contador@gmail.com  Contador12345
+  Desactivada         inactiva@gmail.com  Inactiva12345
 """
 
 from datetime import date, timedelta
@@ -235,20 +235,20 @@ def cargar_datos(preparar: bool = True) -> None:
         preparar_base_de_datos()
     db = SesionLocal()
     try:
-        admin = cuenta(db, "admin@misfinanzas.test", "Admin12345", nombre="Administrador",
+        admin = cuenta(db, "admin@gmail.com", "Admin12345", nombre="Administrador",
                        rol=RolUsuario.ADMIN, tipo_cuenta=TipoCuenta.PERSONAL)
-        demo = cuenta(db, "demo@misfinanzas.test", "Demo12345", nombre="Usuario Demo",
+        demo = cuenta(db, "juan@gmail.com", "Demo12345", nombre="Usuario Demo",
                       tipo_cuenta=TipoCuenta.PERSONAL, objetivo="AHORRAR", plan=Plan.GRATIS)
         if demo.solicito_pro_en is None:
             demo.solicito_pro_en = ahora()
-        espiga = cuenta(db, "espiga@misfinanzas.test", "Espiga12345", nombre="Panadería La Espiga",
+        espiga = cuenta(db, "espiga@gmail.com", "Espiga12345", nombre="Panadería La Espiga",
                         tipo_cuenta=TipoCuenta.NEGOCIO, rol_negocio=RolNegocio.PROPIETARIO, plan=Plan.PRO,
                         sector="ALIMENTOS", nit="900123456-7", responsable="Carlos Pérez")
-        laura = cuenta(db, "laura@misfinanzas.test", "Empleado12345", nombre="Laura Gómez",
+        laura = cuenta(db, "laura@gmail.com", "Empleado12345", nombre="Laura Gómez",
                        tipo_cuenta=TipoCuenta.NEGOCIO, negocio_id=espiga.id, rol_negocio=RolNegocio.EMPLEADO)
-        cuenta(db, "contador@misfinanzas.test", "Contador12345", nombre="Martín Contador",
+        cuenta(db, "contador@gmail.com", "Contador12345", nombre="Martín Contador",
                tipo_cuenta=TipoCuenta.NEGOCIO, negocio_id=espiga.id, rol_negocio=RolNegocio.CONTADOR)
-        inactiva = cuenta(db, "inactiva@misfinanzas.test", "Inactiva12345", nombre="Cuenta Inactiva",
+        inactiva = cuenta(db, "inactiva@gmail.com", "Inactiva12345", nombre="Cuenta Inactiva",
                           activo=False, tipo_cuenta=TipoCuenta.PERSONAL)
 
         categorias_de(db, inactiva, CATEGORIAS_INICIALES[TipoCuenta.PERSONAL])

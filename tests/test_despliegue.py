@@ -29,7 +29,7 @@ def test_carga_la_demostracion_solo_si_la_base_esta_vacia(cliente_anonimo):
 
     db = SesionLocal()
     try:
-        admin = db.query(Usuario).filter(Usuario.email == "admin@misfinanzas.test").one()
+        admin = db.query(Usuario).filter(Usuario.email == "admin@gmail.com").one()
         total = db.query(Usuario).count()
     finally:
         db.close()

@@ -220,12 +220,12 @@ Las crea `python seed.py`. Son **solo para la demostración**.
 
 | Cuenta | Correo | Contraseña | Qué muestra |
 |--------|--------|------------|-------------|
-| Administrador | `admin@misfinanzas.test` | `Admin12345` | Sección Usuarios, métricas, solicitudes de Pro |
-| Personal (Gratis) | `demo@misfinanzas.test` | `Demo12345` | 6 meses de datos, metas (en el límite del plan), deudas, recurrentes, solicitud de Pro pendiente |
-| Negocio (Pro) | `espiga@misfinanzas.test` | `Espiga12345` | Panadería con cajas, transferencias, cuentas por cobrar/pagar, equipo |
-| Empleada | `laura@misfinanzas.test` | `Empleado12345` | Solo registra y ve movimientos de la panadería |
-| Contador | `contador@misfinanzas.test` | `Contador12345` | Ve y exporta todo, no puede editar |
-| Desactivada | `inactiva@misfinanzas.test` | `Inactiva12345` | No puede iniciar sesión |
+| Administrador | `admin@gmail.com` | `Admin12345` | Sección Usuarios, métricas, solicitudes de Pro |
+| Personal (Gratis) | `juan@gmail.com` | `Demo12345` | 6 meses de datos, metas (en el límite del plan), deudas, recurrentes, solicitud de Pro pendiente |
+| Negocio (Pro) | `espiga@gmail.com` | `Espiga12345` | Panadería con cajas, transferencias, cuentas por cobrar/pagar, equipo |
+| Empleada | `laura@gmail.com` | `Empleado12345` | Solo registra y ve movimientos de la panadería |
+| Contador | `contador@gmail.com` | `Contador12345` | Ve y exporta todo, no puede editar |
+| Desactivada | `inactiva@gmail.com` | `Inactiva12345` | No puede iniciar sesión |
 
 ## Correr las pruebas
 
